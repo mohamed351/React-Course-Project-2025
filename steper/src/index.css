@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter UI", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+}
+.steps {
+  background: #f6f6f6;
+  width: 50%;
+  margin: auto;
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+}
+.steps .numbers {
+  display: flex;
+  cursor: pointer;
+  justify-content: space-around;
+}
+.steps .numbers div.active {
+  background-image: linear-gradient(
+    92.88deg,
+    #455eb5 9.16%,
+    #5643cc 43.89%,
+    #673fd7 64.72%
+  );
+  color: #fff;
+}
+.steps .numbers div {
+  flex: 0 auto;
+  width: 2rem;
+  height: 2rem;
+  padding: 5px;
+  border-radius: 50%;
+  background-color: #e2e2e0;
+  text-align: center;
+}
+.steps p {
+  text-align: center;
+  padding: 2rem 0;
+}
+.buttons {
+  display: flex;
+  justify-content: space-around;
+}
+/*Button Primary */
+
+.btn-primary {
+  background-image: linear-gradient(
+    92.88deg,
+    #455eb5 9.16%,
+    #5643cc 43.89%,
+    #673fd7 64.72%
+  );
+  border-radius: 8px;
+  border-style: none;
+  box-sizing: border-box;
+  color: #ffffff;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-family: "Inter UI", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  height: 2rem;
+  padding: 0 1.8rem;
+  text-align: center;
+  text-shadow: rgba(0, 0, 0, 0.25) 0 3px 8px;
+  transition: all 0.5s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.btn-primary:hover {
+  box-shadow: rgba(80, 63, 205, 0.5) 0 1px 30px;
+  transition-duration: 0.1s;
+}
+
+@media (min-width: 768px) {
+  .btn-primary {
+    padding: 0 2.6rem;
+  }
+}
